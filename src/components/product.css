@@ -1,0 +1,115 @@
+body {
+  background: #f3f4f6;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container Layout */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+/* Product Card Design */
+.product-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
+}
+
+/* Product Image */
+.product-img {
+  width: 60%;
+  height: 210px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  justify-content: center;
+}
+
+/* Name & Price */
+.price {
+  font-size: 18px;
+  color: #1489b7;
+  font-weight: 600;
+}
+
+/* Button */
+.btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ffcc00;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.btn:hover {
+  background: #0056c7;
+}
+/* Category buttons */
+ .category-nav { display: flex;
+   justify-content: center; 
+   gap: 12px; 
+   margin: 20px 0;
+   }
+    .category-nav button 
+    { padding: 8px 14px;
+       border-radius: 8px; 
+       border: none; 
+       cursor: pointer; 
+       font-weight: 500;
+        background: #f6f7f9; 
+      }
+       .category-nav button.active
+        { background: #001f3f;
+           /* navy blue active */
+            color: white; 
+          }
+          .qty-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-box button {
+  background: #11c483;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.qty-box span {
+  font-weight: bold;
+  font-size: 18px;
+}
+.buy-now-btn {
+  background-color: #ff5722;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buy-now-btn:hover {
+  background-color: #e64a19;
+}
